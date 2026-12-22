@@ -1,10 +1,17 @@
 [
   {
-    "group": "Apps",
+    "group": "Apps & Games",
     "title": "You're Out",
     "url": "/youre-out/",
     "description": "A grocery list for iPhone. Keep one list per store and tap what you're out of.",
     "img": "youreout.jpg"
+  },
+  {
+    "group": "Apps & Games",
+    "title": "Arcade",
+    "url": "/arcade/",
+    "description": "Small browser games to play solo or with friends. Fly a seagull with a grudge, drift race, or fend off goblins.",
+    "img": "arcade.jpg"
   },
   {
     "group": "Guides & Collections",
