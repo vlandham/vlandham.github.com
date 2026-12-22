@@ -104,8 +104,19 @@ a img {
   color: var(--text-strong);
 }
 
+/* Keep linked sections clear of the sticky menu. */
+html {
+  scroll-padding-top: 5rem;
+}
+
+/* A slim menu that stays at the top while scrolling. */
 #menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
   border-top: 3px solid var(--text-strong);
+  border-bottom: 1px solid var(--border);
 }
 
 #menu ul {
@@ -124,7 +135,7 @@ a img {
   display: block;
   font-size: 1.3em;
   padding: 0 0.5em;
-  line-height: 2.5em;
+  line-height: 2em;
   font-weight: normal;
   text-decoration: none;
 }
@@ -154,17 +165,10 @@ a img {
   background: var(--text-strong);
 }
 
-/* Pages with sticky_nav: true keep a slim menu at the top while scrolling. */
-#menu.sticky {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: var(--bg);
-  border-bottom: 1px solid var(--border);
-}
-
-#menu.sticky ul li a {
-  line-height: 2em;
+/* Zoomed images cover the sticky menu. */
+.medium-zoom-overlay,
+.medium-zoom-image--open {
+  z-index: 20;
 }
 
 #footer {
@@ -505,19 +509,27 @@ h2 + .eyebrow {
     font-size: 3rem;
   }
 
+  /* Keep the links on one line so the sticky menu stays slim. */
   #menu ul {
-    text-align: left;
+    display: flex;
+    gap: 1.2rem;
     padding-right: 0;
   }
 
   #menu ul li a {
     font-size: 1.15em;
-    padding: 0 1.2rem 0 0;
+    padding: 0;
   }
 
   #menu ul li a[aria-current]::before {
     left: 0;
-    right: 1.2rem;
+    right: 0;
+  }
+}
+
+@media (max-width: 359px) {
+  #menu ul li a {
+    font-size: 1em;
   }
 }
 

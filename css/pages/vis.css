@@ -121,8 +121,8 @@
 
   .vis-toc-inner {
     position: sticky;
-    top: 1.5rem;
-    max-height: calc(100vh - 3rem);
+    top: 6rem;
+    max-height: calc(100vh - 7.5rem);
     overflow-y: auto;
     font-size: 1.35rem;
     scrollbar-width: thin;

@@ -75,7 +75,7 @@
           </div>
           {% comment %}Posts count as Writing: Jekyll sets their page.id to the post URL.{% endcomment %}
           {% assign section = page.id %}{% if page.collection == "posts" %}{% assign section = "posts" %}{% endif %}
-          <nav id="menu"{% if page.sticky_nav %} class="sticky"{% endif %} aria-label="Main">
+          <nav id="menu" aria-label="Main">
             <ul>
               <li><a href="/"{% if section == "posts" %} aria-current="{% if page.url == '/' or page.url == '/index.html' %}page{% else %}true{% endif %}"{% endif %}>Writing</a></li>
               <li><a href="/vis"{% if section == "vis" %} aria-current="page"{% endif %}>Visualizations</a></li>
