@@ -73,22 +73,16 @@
           <div id="header">
             <h1><a href="/">Jim Vallandingham</a></h1>
           </div>
-          <div id="menu">
+          {% comment %}Posts count as Writing: Jekyll sets their page.id to the post URL.{% endcomment %}
+          {% assign section = page.id %}{% if page.collection == "posts" %}{% assign section = "posts" %}{% endif %}
+          <nav id="menu"{% if page.sticky_nav %} class="sticky"{% endif %} aria-label="Main">
             <ul>
-              <li><a class="posts-link {{ page.id }}" href="/">Writing</a></li>
-              <li>
-                <a class="vis-link {{ page.id }}" href="/vis">Visualizations</a>
-              </li>
-              <li>
-                <a class="projects-link {{ page.id }}" href="/projects"
-                  >Projects</a
-                >
-              </li>
-              <li>
-                <a class="about-link {{ page.id }}" href="/about.html">About</a>
-              </li>
+              <li><a href="/"{% if section == "posts" %} aria-current="{% if page.url == '/' or page.url == '/index.html' %}page{% else %}true{% endif %}"{% endif %}>Writing</a></li>
+              <li><a href="/vis"{% if section == "vis" %} aria-current="page"{% endif %}>Visualizations</a></li>
+              <li><a href="/projects"{% if section == "projects" %} aria-current="page"{% endif %}>Projects</a></li>
+              <li><a href="/about.html"{% if section == "about" %} aria-current="page"{% endif %}>About</a></li>
             </ul>
-          </div>
+          </nav>
           <div id="content">{{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}</div>
         </div>
       </div>

@@ -116,10 +116,12 @@ a img {
 }
 
 #menu ul li {
-  display: inline;
+  display: inline-block;
+  margin: 0;
 }
 
 #menu ul li a {
+  display: block;
   font-size: 1.3em;
   padding: 0 0.5em;
   line-height: 2.5em;
@@ -127,11 +129,42 @@ a img {
   text-decoration: none;
 }
 
-#menu .posts-link.posts,
-#menu .vis-link.vis,
-#menu .about-link.about,
-#menu .projects-link.projects {
-  text-decoration: underline;
+#menu ul li a {
+  color: var(--text-dim);
+}
+
+#menu ul li a:hover {
+  color: var(--text-strong);
+}
+
+/* Current page: a tab hanging from the rule above the menu. */
+#menu ul li a[aria-current] {
+  position: relative;
+  color: var(--text-strong);
+  font-weight: 600;
+}
+
+#menu ul li a[aria-current]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0.5em;
+  right: 0.5em;
+  height: 4px;
+  background: var(--text-strong);
+}
+
+/* Pages with sticky_nav: true keep a slim menu at the top while scrolling. */
+#menu.sticky {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+#menu.sticky ul li a {
+  line-height: 2em;
 }
 
 #footer {
@@ -397,13 +430,6 @@ h2 + .eyebrow {
 }
 
 /* Home page */
-.intro {
-  max-width: 680px;
-  margin-top: 1rem;
-  font-size: 2.1rem;
-  line-height: 1.55;
-}
-
 .featured {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -487,6 +513,11 @@ h2 + .eyebrow {
   #menu ul li a {
     font-size: 1.15em;
     padding: 0 1.2rem 0 0;
+  }
+
+  #menu ul li a[aria-current]::before {
+    left: 0;
+    right: 1.2rem;
   }
 }
 

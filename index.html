@@ -1,19 +1,13 @@
 ---
 layout: default
 id: posts
+sticky_nav: true
 twitter_type: summary_large_image
 description: Writing, visualizations, and projects by Jim Vallandingham.
 img: /images/vis/vis_card.png
 ---
 
 <div class="main-body">
-  <p class="intro">
-    I'm a software developer focused on data visualization, data analysis, and
-    data science. This site collects my writing and talks, along with
-    <a href="/vis/">visualizations</a> and <a href="/projects/">projects</a>
-    I've made over the years. More <a href="/about.html">about me</a>.
-  </p>
-
   <h2>Selected Work</h2>
   <div class="featured">
     {% assign featured = site.data.vis | where: "featured", true %}
