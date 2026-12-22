@@ -35,6 +35,16 @@
   description: |
     A hack-week project to try to replicate some of Uber Manifold's capabilities in visualizing the performance of multiple statistical models. The novelity of this approach is in its use of input data clusters to compare model results.
 
+- id: seattle_in_context
+  title: "Seattle In Context"
+  year: 2020
+  url: "/seattle/"
+  image: /images/vis/banners/seattle_in_context.jpg
+  image_size: [800, 200]
+  alt: "Outlined map of downtown Seattle blocks around 2nd Ave and Union St, with lettered buildings"
+  description: |
+    Maps, trivia, and jokes to understand downtown Seattle just a bit more. Pick an area to get block-by-block details of the people, places, and things there.
+
 - id: process_simulation
   title: "Process Simulation Animation"
   year: 2020
@@ -147,6 +157,19 @@
 
     [Buoyant Prototype Case Study](https://bocoup.com/work/buoyant)
 
+- id: seattle_maps
+  title: "Historic Seattle Maps"
+  year: 2016
+  url: "/seattle_maps/"
+  image: /images/vis/banners/seattle_maps.jpg
+  image_size: [800, 198]
+  alt: "Illustrated bird's-eye view of old Seattle, with brick buildings and piers along the waterfront"
+  description: |
+    A collection of historic Seattle maps from 1884 to 1935, organized for easy browsing.
+  links:
+    - label: "Source Code"
+      url: "https://github.com/vlandham/seattle_maps"
+
 - id: speaker_web
   title: "Web of Speakers"
   year: 2015
@@ -215,18 +238,6 @@
   links:
     - label: "SpectrogramJS"
       url: "https://github.com/vlandham/spectrogramJS"
-
-- id: seattle_atlas
-  title: "Seattle Atlas"
-  year: 2014
-  url: "https://github.com/vlandham/seattle-atlas"
-  image: /images/vis/banners/seattle.png
-  image_size: [1600, 200]
-  alt: "Map of Seattle streets drawn in thin gray lines"
-  description: |
-    A little project to try to bring together many potential data sources for making maps about and for the city of Seattle.
-
-    Not a full visualization, but the start of a toolkit to make maps and other visualizations, Seattle Atlas uses the power of [Make](https://bost.ocks.org/mike/make/) to allow for easy downloading and conversion of shapefiles and data from a variety of sources.
 
 - id: small_mults
   title: "Interactive Small Multiples"
