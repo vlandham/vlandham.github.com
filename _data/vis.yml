@@ -1,5 +1,18 @@
 # Entries for /vis/, newest first. `description` is Markdown.
 
+- id: bear_island
+  title: "Bear Island"
+  year: 2026
+  url: "https://gardeninsound.website/"
+  image: /images/vis/banners/bear_island.png
+  image_size: [1600, 400]
+  alt: "Pixel art street scene at Alki Beach, with a white rabbit on the road beside a pavilion, a tide sign, and orange trees"
+  description: |
+    Walk the streets of West Seattle as a small rabbit and find ten years of Mike's public propaganda art. The map is built from real street and building data (© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors) and drawn like an old Super Nintendo game. Other visitors' rabbits hop around with you, so bring a friend! You can also [see the whole island from above](https://gardeninsound.website/overview/).
+  links:
+    - label: "Source Code"
+      url: "https://github.com/gardeninsound/map"
+
 - id: hive_horoscope
   title: "Hive Horoscope"
   year: 2026
