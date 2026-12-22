@@ -1,10 +1,10 @@
 # Entries for /vis/, newest first. `description` is Markdown.
 
-- id: bear_island
-  title: "Bear Island"
+- id: garden_in_sound
+  title: "Garden in Sound"
   year: 2026
   url: "https://gardeninsound.website/"
-  image: /images/vis/banners/bear_island.png
+  image: /images/vis/banners/garden_in_sound.png
   image_size: [1600, 400]
   alt: "Pixel art street scene at Alki Beach, with a white rabbit on the road beside a pavilion, a tide sign, and orange trees"
   description: |
