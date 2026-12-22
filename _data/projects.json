@@ -42,6 +42,13 @@
     "img": "scrollytelling.jpg"
   },
   {
+    "group": "Guides & Collections",
+    "title": "Mr. Blue Bison",
+    "url": "https://mrbluebison.com/",
+    "description": "A home for the things our family makes. Mostly B's sewing and knitting, plus a few of my prints.",
+    "img": "mrbluebison.jpg"
+  },
+  {
     "group": "Code",
     "title": "textkit",
     "url": "https://learntextvis.github.io/textkit/",
