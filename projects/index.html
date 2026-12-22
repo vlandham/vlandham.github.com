@@ -3,12 +3,12 @@ layout: default
 title: Projects
 id: projects
 twitter_type: summary_large_image
-description: Apps, games, guides, and code by Jim Vallandingham.
+description: Apps, games, books, guides, and code by Jim Vallandingham.
 img: /images/vis/vis_card.png
 ---
 
 <h2>Projects</h2>
-<p>Apps, games, guides, and code. The charts and maps live in <a href="/vis/">Visualizations</a>.</p>
+<p>Apps, games, books, guides, and code. The charts and maps live in <a href="/vis/">Visualizations</a>.</p>
 {% assign groups = site.data.projects | group_by: "group" %}
 {% for group in groups %}
 <h3 class="eyebrow">{{ group.name | escape }}</h3>

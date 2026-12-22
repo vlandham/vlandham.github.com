@@ -14,6 +14,20 @@
     "img": "arcade.jpg"
   },
   {
+    "group": "Books",
+    "title": "Captain Z and the Treasure of Castle Island",
+    "url": "/captainzbook/",
+    "description": "A pirate adventure for kids, with a stolen map and a pet crow. Illustrated by Victoria Grace Elliott.",
+    "img": "captainz.jpg"
+  },
+  {
+    "group": "Books",
+    "title": "Zia in the Woods",
+    "url": "/zia_in_the_woods/",
+    "description": "A picture book about an adventurous girl and a most unusual race. Illustrated by Victoria Grace Elliott.",
+    "img": "ziainthewoods.jpg"
+  },
+  {
     "group": "Guides & Collections",
     "title": "LearnJSData",
     "url": "http://learnjsdata.com/",
