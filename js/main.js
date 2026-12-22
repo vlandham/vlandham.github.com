@@ -30,6 +30,31 @@ if (navigator.clipboard) {
   });
 }
 
+// Show a small "vallandingham" in the sticky menu while the big name is off screen.
+(function () {
+  var title = document.querySelector("#header h1");
+  var menu = document.getElementById("menu");
+  if (!title || !menu || !window.IntersectionObserver) return;
+
+  // Mouse shortcut only: the big name is already a home link for keyboards and screen readers.
+  var name = document.createElement("a");
+  name.className = "menu-name";
+  name.href = "/";
+  name.tabIndex = -1;
+  name.setAttribute("aria-hidden", "true");
+  "vallandingham".split("").forEach(function (letter, i) {
+    var span = document.createElement("span");
+    span.textContent = letter;
+    span.style.setProperty("--i", i);
+    name.appendChild(span);
+  });
+  menu.prepend(name);
+
+  new IntersectionObserver(function (entries) {
+    name.classList.toggle("is-shown", !entries[entries.length - 1].isIntersecting);
+  }).observe(title);
+})();
+
 // Theme toggle: auto follows the system setting; light/dark are saved.
 (function () {
   var toggle = document.querySelector(".theme-toggle");

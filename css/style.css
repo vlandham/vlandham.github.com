@@ -171,6 +171,64 @@ html {
   z-index: 20;
 }
 
+/* Once the big name scrolls away, its letters pop up at the left of the menu.
+   When it comes back, the small name floats up and away. */
+.menu-name {
+  display: none;
+}
+
+@media (min-width: 750px) {
+  .menu-name {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    font-size: 1.3em;
+    font-weight: 600;
+    line-height: 2em;
+    text-decoration: none;
+    color: var(--text-strong);
+    visibility: hidden;
+    transition: visibility 0s 0.3s;
+  }
+
+  .menu-name span {
+    display: inline-block;
+    transform: translateY(-100%);
+    opacity: 0;
+    transition: transform 0.3s ease-in, opacity 0.3s ease-in;
+  }
+
+  .menu-name.is-shown {
+    visibility: visible;
+    transition-delay: 0s;
+  }
+
+  .menu-name.is-shown span {
+    transform: none;
+    opacity: 1;
+    transition: none;
+    animation: menu-name-in 0.3s cubic-bezier(0.3, 1.6, 0.6, 1) backwards;
+    animation-delay: calc(var(--i) * 20ms);
+  }
+}
+
+@keyframes menu-name-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-name,
+  .menu-name span,
+  .menu-name.is-shown span {
+    transition: none;
+    animation: none;
+  }
+}
+
 #footer {
   margin-bottom: 2em;
   color: var(--text-dim);
