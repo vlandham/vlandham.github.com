@@ -707,3 +707,23 @@ h2 + .eyebrow {
   color: var(--text-dim);
   margin: 1.5rem 0 1rem;
 }
+
+/* About page: readable line length, compact link and publication lists. */
+.about {
+  max-width: 760px;
+}
+
+.about .list-unstyled li {
+  margin-bottom: 0.4rem;
+}
+
+.pub-list {
+  list-style: none;
+  margin-left: 0;
+  font-size: 1.7rem;
+  line-height: 1.45;
+}
+
+.pub-list li {
+  margin-bottom: 1.2rem;
+}
