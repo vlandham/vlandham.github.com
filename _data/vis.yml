@@ -3,6 +3,7 @@
 - id: garden_in_sound
   title: "Garden in Sound"
   year: 2026
+  featured: true
   url: "https://gardeninsound.website/"
   image: /images/vis/banners/garden_in_sound.png
   image_size: [1600, 400]
@@ -217,7 +218,6 @@
 - id: vintage_bump_chart
   title: "Vintage Bump Chart in Code"
   year: 2015
-  featured: true
   url: "/census_bump/"
   image: /images/vis/banners/bumpchart.png
   image_size: [1600, 200]
