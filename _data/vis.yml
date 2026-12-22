@@ -8,7 +8,7 @@
   image_size: [1600, 400]
   alt: "Pixel art street scene at Alki Beach, with a white rabbit on the road beside a pavilion, a tide sign, and orange trees"
   description: |
-    Walk the streets of West Seattle as a small rabbit and find ten years of Mike's public propaganda art. The map is built from real street and building data (© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors) and drawn like an old Super Nintendo game. Other visitors' rabbits hop around with you, so bring a friend! You can also [see the whole island from above](https://gardeninsound.website/overview/).
+    Walk the streets of West Seattle as a small rabbit and find ten years of [Mike's public propaganda art](https://westseattleblog.com/2024/07/enigmatic-messages-on-utility-poles-and-boarded-up-storefronts-heres-what-we-found-out-about-who-and-why/). The map is built from real street and building data and is an interactive, collaborative video game-esque playground of whimsy. Come play, search, chat, discover and create. Other visitors' rabbits hop around with you, so bring a friend!
   links:
     - label: "Source Code"
       url: "https://github.com/gardeninsound/map"
